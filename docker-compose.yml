@@ -1,11 +1,8 @@
 services:
   fallfence-api:
     build: .
-    image: fallfence-api:1.0.0
-    container_name: fallfence-api
-    restart: unless-stopped
     ports:
-      - "3939:3939"
+      - "3000:3000"
     environment:
-      - NODE_ENV=production
-      - PORT=3939
+      PORT: "3000"
+    restart: unless-stopped
