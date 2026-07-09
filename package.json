@@ -1,0 +1,41 @@
+{
+  "name": "@ai-native-solutions/fallfence-api",
+  "version": "1.0.0",
+  "description": "HTTP API server (Express) wrapping @ai-native-solutions/fallfence-sdk. REST endpoints for analyze, detect, kill-shot, draft.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "fallfence-api": "src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "Dockerfile",
+    "docker-compose.yml"
+  ],
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "fallfence",
+    "api",
+    "express",
+    "http",
+    "debate",
+    "ai-native-solutions"
+  ],
+  "author": "AI-Native Solutions",
+  "license": "MIT",
+  "dependencies": {
+    "@ai-native-solutions/fallfence-sdk": "^1.0.0",
+    "express": "^4.19.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sjgant80-hub/fallfence-api.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
