@@ -1,23 +1,19 @@
 {
   "name": "@ai-native-solutions/fallfence-api",
   "version": "1.0.0",
-  "description": "fallfence HTTP API · Express wrapper around @ai-native-solutions/fallfence-sdk",
+  "description": "Companion API for fallfence · minted by mint-all · sovereign estate",
   "type": "module",
   "main": "src/index.js",
-  "files": ["src", "README.md", "LICENSE", "Dockerfile", "docker-compose.yml"],
-  "scripts": {
-    "start": "node src/index.js"
-  },
-  "keywords": ["fallfence", "api", "http", "express", "ai-native-solutions"],
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
   "author": "AI-Native Solutions",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/sjgant80-hub/fallfence-api.git"
-  },
-  "dependencies": {
-    "express": "^4.19.0",
-    "@ai-native-solutions/fallfence-sdk": "^1.0.0"
   },
   "publishConfig": {
     "access": "public"

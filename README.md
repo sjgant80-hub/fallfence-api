@@ -1,12 +1,19 @@
-# fallfence-api
+# fallfence API
 
-HTTP API wrapping `@ai-native-solutions/fallfence-sdk`.
+> Companion API for fallfence · minted by mint-all · sovereign estate
 
-## Run
-```bash
-npm start
-# or
-docker compose up
+## Install
+
+```
+npm install @ai-native-solutions/fallfence-api
 ```
 
-MIT · AI-Native Solutions
+## Links
+
+- FallMarket listing: https://sjgant80-hub.github.io/fallmarket/listing.html?id=fallfence-api
+- Source: https://github.com/sjgant80-hub/fallfence-api
+
+
+## License
+
+MIT · Copyright 2026 AI-Native Solutions · https://ai-nativesolutions.com
